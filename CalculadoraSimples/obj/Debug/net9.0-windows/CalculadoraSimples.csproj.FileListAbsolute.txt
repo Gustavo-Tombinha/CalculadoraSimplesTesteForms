@@ -1,0 +1,16 @@
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\bin\Debug\net9.0-windows\CalculadoraSimples.exe
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\bin\Debug\net9.0-windows\CalculadoraSimples.deps.json
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\bin\Debug\net9.0-windows\CalculadoraSimples.runtimeconfig.json
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\bin\Debug\net9.0-windows\CalculadoraSimples.dll
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\bin\Debug\net9.0-windows\CalculadoraSimples.pdb
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\obj\Debug\net9.0-windows\CalculadoraSimples.Form1.resources
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\obj\Debug\net9.0-windows\CalculadoraSimples.csproj.GenerateResource.cache
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\obj\Debug\net9.0-windows\CalculadoraSimples.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\obj\Debug\net9.0-windows\CalculadoraSimples.AssemblyInfoInputs.cache
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\obj\Debug\net9.0-windows\CalculadoraSimples.AssemblyInfo.cs
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\obj\Debug\net9.0-windows\CalculadoraSimples.csproj.CoreCompileInputs.cache
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\obj\Debug\net9.0-windows\CalculadoraSimples.dll
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\obj\Debug\net9.0-windows\refint\CalculadoraSimples.dll
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\obj\Debug\net9.0-windows\CalculadoraSimples.pdb
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\obj\Debug\net9.0-windows\CalculadoraSimples.genruntimeconfig.cache
+C:\Users\gustavo.hsilva73\Documents\WorkSpace\Source\Repos\CalculadoraSimples\obj\Debug\net9.0-windows\ref\CalculadoraSimples.dll
